@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Ecommerce Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="./ASSETS/Layout/Brand/logo-colored.png" height="55px" alt="logo">
+            </div>
+            <div class="search-box">
+                <input type="search" name="search" id="search-input" placeholder="Search">
+                <div class="drop">
+                    <button class="drop-btn">All category <i class="fa-solid fa-angle-down"></i></button>
+                    <ul class="drop-menu">
+                        <li>Fashion</li>
+                        <li>Electronics</li>
+                        <li>Clothing</li>
+                        <li>Home & Kitchen</li>
+                    </ul>
+                </div>
+                <button>Search</button>
+            </div>
+            <div class="menu-1">
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-user"></i>Profile</a></li>
+                    <li><a href="#"><i class="fa-solid fa-comment-dots"></i>Massage</a></li>
+                    <li><a href="#"><i class="fa-solid fa-heart"></i>Orders</a></li>
+                    <li><a href="#"><i class="fa-solid fa-cart-shopping"></i>Mycart</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- ============================== mian menu ============================== -->
+        <div class="main-menu">
+
+            <ul class="menu-2">
+                <li><a href="#"><i class="fa-solid fa-bars"></i> All category</a></li>
+                <li><a href="#">Hot offers</a></li>
+                <li><a href="#">Gift boxes</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Menu item</a></li>
+                <div id="help">
+                    <li><a href="#">Helps <i class="fa-solid fa-angle-down"></i></a>
+                        <ul class="help-menu">
+                            <li>Help Center</li>
+                            <li>Contact Us</li>
+                            <li>How to Buy</li>
+                            <li>Track Your Order</li>
+                        </ul>
+                    </li>
+                </div>
+            </ul>
+
+            <div class="menu-2nd">
+                <div class="usd">
+                    <button>English, USD <i class="fa-solid fa-angle-down"></i></button>
+                    <ul id="usd-menu">
+                        <li>اردو (UR)</li>
+                        <li>Español (ES)</li>
+                        <li>Français (FR)</li>
+                        <li>Deutsch (DE)</li>
+                        <li>中文 (CN)</li>
+                    </ul>
+                </div>
+                <div class="ship">
+                    <button> Ship to <img src="./ASSETS/Layout1/Image/flags/DE@2x.png" alt=""> <i
+                            class="fa-solid fa-angle-down"></i></button>
+                    <ul id="ship-menu">
+                        <li> Arabic <img src="./ASSETS/Layout1/Image/flags/AE@2x.png" alt=""></li>
+                        <li> Chaina <img src="./ASSETS/Layout1/Image/flags/CN@2x.png" alt=""></li>
+                        <li> Britain <img src="./ASSETS/Layout1/Image/flags/GB@2x.png" alt=""></li>
+                        <li> USA <img src="./ASSETS/Layout1/Image/flags/US@2x.png" alt=""></li>
+                        <li> France <img src="./ASSETS/Layout1/Image/flags/FR@2x.png" alt=""></li>
+                        <li> Denmark <img src="./ASSETS/Layout1/Image/flags/DK@2x.png" alt=""></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================== main section ===================================== -->
+
+    <main>
+
+        <section class="hero-section">
+            <div class="hero-1">
+                <ul>
+                    <li id="hero-1-itm" class="activeli">Automobiles</li>
+                    <li id="hero-1-itm">Clothes and wear</li>
+                    <li id="hero-1-itm">Home interiors</li>
+                    <li id="hero-1-itm">Computer and Tech</li>
+                    <li id="hero-1-itm">Tools, equipmenys</li>
+                    <li id="hero-1-itm">Sports and outodoor</li>
+                    <li id="hero-1-itm">Animals and pets</li>
+                    <li id="hero-1-itm">Machinery tools</li>
+                    <li id="hero-1-itm">More category</li>
+                </ul>
+            </div>
+            <div class="hero-2">
+                <p>Latest tranding</p>
+                <h2>Electronic items</h2>
+                <button id="norml-btn">Learn more</button>
+            </div>
+            <div class="hero-3">
+                <div class="hero-3-1st">
+                    <div class="user">
+                        <div class="profile-pic"><i class="fa-solid fa-user"></i></div>
+                        <p>Hi, user <br>lets get started</p>
+                    </div>
+                    <button id="join">Join now</button>
+                    <button id="login">Log in</button>
+                </div>
+                <div class="hero-3-2nd">
+                    <p>Get US $10 off <br> with a new <br> supplier</p>
+                </div>
+                <div class="hero-3-3rd"> Send quotes with <br>suppliers <br> prefernces</div>
+
+            </div>
+        </section>
+
+
+        <!-- ============================Deal and offer section============================= -->
+
+        <section class="deal-offer">
+            <div class="deal-offer-1st">
+
+                <h2>Deal and offers</h2>
+                <p>Hygiene equipment</p>
+                <div class="deal">
+                    <span>
+                        <h3>04</h3>
+                        <p>Days</p>
+                    </span>
+                    <span>
+                        <h3>13</h3>
+                        <p>Hours</p>
+                    </span>
+                    <span>
+                        <h3>34</h3>
+                        <p>Min</p>
+                    </span>
+                    <span>
+                        <h3>56</h3>
+                        <p>Sec</p>
+                    </span>
+                </div>
+            </div>
+
+            <a href="web-list.html" target="_blank">
+                <div class="deal-offer-2nd">
+                    <img src="./ASSETS/Image/tech/8.png" height="140px" alt="">
+                    <p>Smart Watch</p>
+                    <div class="deng">-25%</div>
+                </div>
+            </a>
+            <a href="web-list.html">
+                <div class="deal-offer-2nd" id="laptop">
+                    <img src="./ASSETS/Image/tech/image 34.png" alt="">
+                    <p>Laptop</p>
+                    <div class="deng">-15%</div>
+
+                </div>
+            </a>
+
+            <a href="web-list.html" target="_blank">
+                <div class="deal-offer-2nd">
+                    <img src="./ASSETS/Image/tech/6.png" height="130px" alt="">
+                    <p>GoPro cameras</p>
+                    <div class="deng">-40%</div>
+                </div>
+            </a>
+            <a href="web-list.html" target="_blank">
+                <div class="deal-offer-2nd">
+                    <img src="./ASSETS/Image/tech/image 29.png" alt="">
+                    <p>Headphones</p>
+                    <div class="deng">-25%</div>
+
+                </div>
+            </a>
+            <a href="web-list.html" target="_blank">
+                <div class="deal-offer-2nd" id="canno">
+                    <img src="./ASSETS/Image/tech/image 23.png" alt="">
+                    <p>Canon Camreras</p>
+                    <div class="deng">-25%</div>
+                </div>
+            </a>
+
+        </section>
+
+        <!-- =========================== Home and outdoor ==============================? -->
+
+        <div class="home-outdoor">
+            <div class="home-1st">
+                <p>Home and <br> outdoor</p>
+                <button id="norml-btn">Sorce now</button>
+            </div>
+
+            <div class="home-2nd">
+                <div class="home-2nd-1">
+
+                    <div class="home-2nd-1-in">
+                        <p>Soft chairs</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/interior/1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Sofa & Chair</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/interior/6.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Kitchen dishes</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/interior/image 93.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Smart watches</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/interior/3.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="home-2nd-1">
+
+                    <div class="home-2nd-1-in">
+                        <p>Kitchen mixer</p>
+                        <div class="from">
+                            <p>From <br> USD 100</p>
+                            <img src="./ASSETS/Image/interior/9.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Blander</p>
+                        <div class="from">
+                            <p>From <br> USD 39</p>
+                            <img src="./ASSETS/Image/interior/8.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Home appliance</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/interior/7.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Cofee maker</p>
+                        <div class="from">
+                            <p>From <br> USD 10</p>
+                            <img src="./ASSETS/Image/interior/image 89.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="home-outdoor">
+            <div class="home2-1st">
+                <p>Consumer <br> Electronics and <br> gadgets</p>
+                <button id="norml-btn">Source now</button>
+            </div>
+
+
+            <div class="home-2nd">
+                <div class="home-2nd-1">
+
+                    <div class="home-2nd-1-in">
+                        <p>Soft chairs</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/tech/8.png" height="90px">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Sofa & Chair</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/tech/6.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Kitchen dishes</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/tech/image 86.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Smart watches</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/tech/image 85.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="home-2nd-1">
+
+                    <div class="home-2nd-1-in">
+                        <p>Kitchen mixer</p>
+                        <div class="from">
+                            <p>From <br> USD 100</p>
+                            <img src="./ASSETS/Image/tech/image 29.png" height="90px" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Blander</p>
+                        <div class="from">
+                            <p>From <br> USD 39</p>
+                            <img src="./ASSETS/Image/tech/image 34.png" height="66px" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Home appliance</p>
+                        <div class="from">
+                            <p>From <br> USD 19</p>
+                            <img src="./ASSETS/Image/tech/image 32.png" alt="">
+                        </div>
+                    </div>
+                    <div class="home-2nd-1-in">
+                        <p>Cofee maker</p>
+                        <div class="from">
+                            <p>From <br> USD 10</p>
+                            <img src="./ASSETS/Image/tech/image 33.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- =============================================An easy===================================== -->
+
+        <section class="an-easy">
+            <div class="easy-1">
+                <h1>An easy way to spend requests to all suppliers</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiumod tempor incididunt.</p>
+            </div>
+
+            <div class="easy-2">
+                <h1>Send quote to suppliers</h1>
+                <form action="">
+                    <input type="text" placeholder="What item you need?">
+                    <textarea name="" placeholder="Type more details" id=""></textarea>
+                    <div class="form-in"> <input type="text" id="qunt" placeholder="Quantity">
+                        <div class="pcs">Pcs <i class="fa-solid fa-angle-down"></i></div>
+                    </div>
+                    <button id="prim"> Send inquiry</button>
+                </form>
+            </div>
+
+        </section>
+
+
+        <!-- ========================= recomed =========================? -->
+
+        <section class="recomend">
+            <h1>Recommended items </h1>
+            <div class="recomend-1st">
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/Bitmap.png" alt="">
+                    <div class="recomend-cont">
+                        <p>$10.30</p>
+                        <span>T-shirt with multiple colore, for men</span>
+                    </div>
+                </div>
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/2 1.png" alt="">
+                    <div class="recomend-cont">
+                        <p>$12.50</p>
+                        <span>Brown winter coat medium size</span>
+                    </div>
+                </div>
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/image 30.png" alt="">
+                    <div class="recomend-cont">
+                        <p>$12.30</p>
+                        <span>Jeans shorts for men blue color</span>
+                    </div>
+                </div>
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/image 24.png" alt="">
+                    <div class="recomend-cont">
+                        <p>$99.00</p>
+                        <span> blue Leather wallet for men</span>
+                    </div>
+                </div>
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/image 26.png" alt="">
+                    <div class="recomend-cont">
+                        <p>34$.00</p>
+                        <span>Jeans bag for travel for men</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="recomend-1st">
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/Bitmap (2).png" alt="">
+                    <div class="recomend-cont">
+                        <p>$9.99</p>
+                        <span>Jeans shorts for men blue color</span>
+                    </div>
+                </div>
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Image/tech/image 86.png" height="160px" alt="">
+                    <div class="recomend-cont">
+                        <p>$8.99</p>
+                        <span>Headset for gaming with mic</span>
+                    </div>
+                </div>
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/image 26.png" alt="">
+                    <div class="recomend-cont">
+                        <p>10$.30</p>
+                        <span>Jeans bag for travel for men</span>
+                    </div>
+                </div>
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Image/interior/3.png" height="170px" alt="">
+                    <div class="recomend-cont">
+                        <p>10$.30</p>
+                        <span>Smart watches to decor your house</span>
+                    </div>
+                </div>
+                <div class="recomend-1st-in">
+                    <img src="./ASSETS/Image/tech/image 85.png" height="160px" alt="">
+                    <div class="recomend-cont">
+                        <p>$80.95</p>
+                        <span>Electric kattle to use hot liquids</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <!-- ===================================== our extra ====================================== -->
+
+        <sectoin class="our-extra">
+
+            <h1>Our extra services</h1>
+            <div class="service-in">
+                <div class="srvc">
+                    <img src="./ASSETS/Image/backgrounds/Mask group.png " height="125px" alt="">
+                    <div class="srvc-in">
+                        <p>Source from <br>industry Hubs</p>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+                <div class="srvc">
+                    <img src="./ASSETS/Image/backgrounds/Mask group (1).png" height="125px" alt="">
+                    <div class="srvc-in">
+                        <p>Customize your <br> products</p>
+                        <i class="fa-solid fa-box-archive"></i>
+                    </div>
+                </div>
+                <div class="srvc">
+                    <img src="./ASSETS/Image/backgrounds/image 106.png " height="125px" alt="">
+                    <div class="srvc-in">
+                        <p>Fast, reliable shipping<br>by ocean or air</p>
+                        <i class="fa-regular fa-paper-plane"></i>
+                    </div>
+                </div>
+                <div class="srvc">
+                    <img src="./ASSETS/Image/backgrounds/image 107.png " height="125px" alt="">
+                    <div class="srvc-in">
+                        <p>Product onitoring <br>and inspection</p>
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                </div>
+            </div>
+
+
+        </sectoin>
+
+
+
+
+        <!-- ==================================== suppliers ================================= -->
+
+        <section class="suply">
+            <h1> Suppliers by region</h1>
+            <div class="suply-in">
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/AE@2x.png" height="26px" alt="">
+                    <p>Arabic Emirates <br><span>shopname.ae</span></p>
+                </div>
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/icon.png" height="27px" alt="">
+                    <p>Astralia <br> <span>shopname.ae</span></p>
+                </div>
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/US@2x.png" height="27px" alt="">
+                    <p>United stated <br><span>shopname.ae</span></p>
+                </div>
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/RU@2x.png" height="27px" alt="">
+                    <p>Russia <br><span>shopname.ru</span></p>
+                </div>
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/IT@2x.png" height="27px" alt="">
+                    <p>Italy <br><span>shopname.it</span></p>
+                </div>
+            </div>
+
+            <div class="suply-in">
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/DK@2x.png" height="26px" alt="">
+                    <p>Denmark <br><span>Denmark.com.dk</span></p>
+                </div>
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/FR@2x.png" height="27px" alt="">
+                    <p>France <br> <span>shopname.com.ae</span></p>
+                </div>
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/DE@2x.png" height="27px" alt="">
+                    <p>Germany<br><span>shopname.ae</span></p>
+                </div>
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/CN@2x.png" height="27px" alt="">
+                    <p>Chaina <br><span>shopname.ae</span></p>
+                </div>
+                <div class="suplier">
+                    <img src="./ASSETS/Layout1/Image/flags/GB@2x.png" height="27px" alt="">
+                    <p>Great britain <br><span>shopname.co.uk</span></p>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <!-- ============================ subscribe ========================= -->
+
+        <section class="subscribe">
+            <h1>Subscribe on our newsletter</h1>
+            <p>Get daily news on up comming offers from many suppliers all over the world</p>
+            <div class="input-group">
+                <span class="input-group-text"><i class="fa-regular fa-envelope"></i></span>
+                <input type="email" class="form-control" placeholder="Email">
+                <button id="prim">Source now</button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ============================== footer =========================== -->
+
+    <footer>
+        <div class="footer-in-1">
+            <img src="./ASSETS/Layout/Brand/logo-colored.png" height="50px" alt="">
+            <p>Best information about the company geis here but mow loerm ipsum is</p>
+            <div class="foort-icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+        <div class="footer-in-2">
+            <div>
+                <p>About</p>
+                <ul>
+                    <li>About Us</li>
+                    <li>find store</li>
+                    <li>Categories</li>
+                    <li>Blogs</li>
+                </ul>
+            </div>
+            <div>
+                <p>Internship</p>
+                <ul>
+                    <li>About Us</li>
+                    <li>find store</li>
+                    <li>Categories</li>
+                    <li>Blogs</li>
+                </ul>
+            </div>
+            <div>
+                <p>Information</p>
+                <ul>
+                    <li>Help Center</li>
+                    <li>Money Refund</li>
+                    <li>Shipping</li>
+                    <li>Contect us</li>
+                </ul>
+            </div>
+            <div>
+                <p>For user</p>
+                <ul>
+                    <li>Login</li>
+                    <li>Register</li>
+                    <li>Setting</li>
+                    <li>My Orders</li>
+                </ul>
+            </div>
+            <div>
+                <p>For user</p>
+                <ul>
+                    <li><img src="./ASSETS/Layout/Misc/market-button.png" alt=""></li>
+                    <li><img src="./ASSETS/Layout/Misc/Group.png" alt=""></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <div class="copy-right">
+        <p>&copy; 2023 Ecommerce.</p>
+        <span><img src="./ASSETS/Layout1/Image/flags/US@2x.png" height="20px" alt=""> English <i
+                class="fa-solid fa-angle-up"></i></span>
+    </div>
+
+    <!-- ====================================================================================================================================== -->
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

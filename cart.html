@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="./ASSETS/Layout/Brand/logo-colored.png" height="55px" alt="logo">
+        </div>
+        <div class="menu-1">
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-user"></i>Profile</a></li>
+                <li><a href="#"><i class="fa-solid fa-comment-dots"></i>Massage</a></li>
+                <li><a href="#"><i class="fa-solid fa-heart"></i>Orders</a></li>
+                <li><a href="#"><i class="fa-solid fa-cart-shopping"></i>Mycart</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+
+        <h1 id="cart-heading">My Cart (3)</h1>
+        <div class="cart">
+            <div class="mycart">
+                <div class="cart-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/Bitmap.png" alt="">
+                    <div class="cart-in-1">
+                        <div>
+                            <p>T-shirt with multiple colors, for men and lady</p>
+                            <span>Size: Medium, color: Black, Material: cotton, Sller: Artil Market</span><br>
+                            <button id="denger">Remove</button>
+                            <button>Save for later</button>
+                        </div>
+                        <span class="cart-in-2">
+                            <p>$78.99</p>
+                            <div class="usd">
+                                <button>Qty: 9 <i class="fa-solid fa-angle-down"></i></button>
+                                <ul id="usd-menu">
+                                    <li>Qty: 1</li>
+                                    <li>Qty: 2</li>
+                                    <li>Qty: 3</li>
+
+                                </ul>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cart-in">
+                    <img src="./ASSETS/Image/tech/tech-7-removebg-preview.png" alt="">
+                    <div class="cart-in-1">
+                        <div>
+                            <p>T-shirt with multiple colors, for men and lady</p>
+                            <span>Size: Medium, color: Black, Material: cotton, Sller: Artil Market</span><br>
+                            <button id="denger">Remove</button>
+                            <button>Save for later</button>
+                        </div>
+                        <span class="cart-in-2">
+                            <p>$78.99</p>
+                            <div class="usd">
+                                <button>Qty: 3 <i class="fa-solid fa-angle-down"></i></button>
+                                <ul id="usd-menu">
+                                    <li>Qty: 1</li>
+                                    <li>Qty: 2</li>
+                                    <li>Qty: 3</li>
+                                    <li>Qty: 4</li>
+                                </ul>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cart-in">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/image_30-removebg-preview.png" alt="">
+                    <div class="cart-in-1">
+                        <div>
+                            <p>T-shirt with multiple colors, for men and lady</p>
+                            <span>Size: Medium, color: Black, Material: cotton, Sller: Artil Market</span><br>
+                            <button id="denger">Remove</button>
+                            <button >Save for later</button>
+                        </div>
+                        <span class="cart-in-2">
+                            <p>$78.99</p>
+                            <div class="usd">
+                                <button>Qty: 1 <i class="fa-solid fa-angle-down"></i></button>
+                                <ul id="usd-menu">
+                                    <li>Qty: 1</li>
+                                    <li>Qty: 2</li>
+                                    <li>Qty: 3</li>
+                                    <li>Qty: 4</li>
+                                </ul>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cart-btn">
+                    <button id="prim"><i class="fa-solid fa-arrow-left"></i> Back to shop</button>
+                    <button id="remove">Remove all</button>
+                </div>
+            </div>
+            <div class="coupon">
+                <div class="coupon-1">
+                    <p>Have a coupon?</p>
+                    <div class="add-cop">
+                        <input type="text" placeholder="Add coupon" name="" id="">
+                        <button>Apply</button>
+                    </div>
+                </div>
+
+                <div class="subtotal">
+                    <div>
+                        <p>Subtotal: </p> <span>$1403.97</span>
+                    </div>
+                    <div>
+                        <p>Discount: </p> <span id="denger">-$60.00</span>
+                    </div>
+                    <div>
+                        <p>Tax: </p> <span id="green">+$14.00</span>
+                    </div>
+                    <div class="checkout">
+                        <div>
+                            <p>Total: </p> <span>$1347.97</span>
+                        </div>
+                        <button>checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="payment">
+            <div class="payment-in">
+                <i class="fa-solid fa-lock"></i>
+                <div>
+                    <p>Secure payment</p>
+                    <span>Have you ever finally just</span>
+                </div>
+            </div>
+
+            <div class="payment-in">
+                <i class="fa-solid fa-comment-dots"></i>
+                <div>
+                    <p>Customer sports</p>
+                    <span>Have you ever finally just</span>
+                </div>
+            </div>
+
+            <div class="payment-in">
+                <i class="fa-solid fa-truck"></i>
+                <div>
+                    <p>Free delivery</p>
+                    <span>Have you ever finally just</span>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="related">
+            <h3>Realated products</h3>
+            <div class="related-in container">
+                <div class="related-in-1">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/image_30-removebg-preview.png" alt="">
+                    <p>$99.50</p>
+                    <span>GoPro HERO6 4k Action <br>Cammere-Black</span>
+                    <br>
+                           <button><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+                </div>
+
+                <div class="related-in-1">
+                    <img src="./ASSETS/Image/tech/tech-7-removebg-preview.png" alt="">
+                   <p>$99.50</p>
+               <span>GoPro HERO6 4k Action <br>Cammere-Black</span>
+                    <br>
+                    <button><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+                </div>
+
+                <div class="related-in-1">
+                    <img src="./ASSETS/Layout/alibaba/Image/cloth/Bitmap.png" alt="">
+                     <p>$99.50</p>
+                <span>GoPro HERO6 4k Action <br>Cammere-Black</span>
+                    <br>
+                    <button><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+                </div>
+
+                <div class="related-in-1">
+                    <img src="./ASSETS/Image/tech/image_86-removebg-preview.png" alt="">
+                   <p>$99.50</p>
+               <span>GoPro HERO6 4k Action <br>Cammere-Black</span>
+                    <br>
+                    <button><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="discount">
+            <div>
+                <h2>Super discount on more than 100 USD</h2>
+                <p>Have you ever finally just write dummy info</p>
+            </div>
+            <button>Shop now</button>
+        </div>
+    </main>
+
+        <!-- ============================== footer =========================== -->
+
+    <footer>
+        <div class="footer-in-1">
+            <img src="./ASSETS/Layout/Brand/logo-colored.png" height="50px" alt="">
+            <p>Best information about the company geis here but mow loerm ipsum is</p>
+            <div class="foort-icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+        <div class="footer-in-2">
+            <div>
+                <p>About</p>
+                <ul>
+                    <li>About Us</li>
+                    <li>find store</li>
+                    <li>Categories</li>
+                    <li>Blogs</li>
+                </ul>
+            </div>
+            <div>
+                <p>Internship</p>
+                <ul>
+                    <li>About Us</li>
+                    <li>find store</li>
+                    <li>Categories</li>
+                    <li>Blogs</li>
+                </ul>
+            </div>
+            <div>
+                <p>Information</p>
+                <ul>
+                    <li>Help Center</li>
+                    <li>Money Refund</li>
+                    <li>Shipping</li>
+                    <li>Contect us</li>
+                </ul>
+            </div>
+            <div>
+                <p>For user</p>
+                <ul>
+                    <li>Login</li>
+                    <li>Register</li>
+                    <li>Setting</li>
+                    <li>My Orders</li>
+                </ul>
+            </div>
+            <div>
+                <p>For user</p>
+                <ul>
+                    <li><img src="./ASSETS/Layout/Misc/market-button.png" alt=""></li>
+                    <li><img src="./ASSETS/Layout/Misc/Group.png" alt=""></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <div class="copy-right">
+        <p>&copy; 2023 Ecommerce.</p>
+        <span><img src="./ASSETS/Layout1/Image/flags/US@2x.png" height="20px" alt=""> English <i
+                class="fa-solid fa-angle-up"></i></span>
+    </div>
+
+    <!-- ====================================================================================================================================== -->
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

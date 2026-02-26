@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Grid View</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =============================== header ============================= -->
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="./ASSETS/Layout/Brand/logo-colored.png" height="55px" alt="logo">
+            </div>
+            <div class="search-box">
+                <input type="search" name="search" id="search-input" placeholder="Search">
+                <div class="drop">
+                    <button class="drop-btn">All category <i class="fa-solid fa-angle-down"></i></button>
+                    <ul class="drop-menu">
+                        <li>Fashion</li>
+                        <li>Electronics</li>
+                        <li>Clothing</li>
+                        <li>Home & Kitchen</li>
+                    </ul>
+                </div>
+                <button>Search</button>
+            </div>
+            <div class="menu-1">
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-user"></i>Profile</a></li>
+                    <li><a href="#"><i class="fa-solid fa-comment-dots"></i>Massage</a></li>
+                    <li><a href="#"><i class="fa-solid fa-heart"></i>Orders</a></li>
+                    <li><a href="#"><i class="fa-solid fa-cart-shopping"></i>Mycart</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- ============================== mian menu ============================== -->
+        <div class="main-menu">
+
+            <ul class="menu-2">
+                <li><a href="#"><i class="fa-solid fa-bars"></i> All category</a></li>
+                <li><a href="#">Hot offers</a></li>
+                <li><a href="#">Gift boxes</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Menu item</a></li>
+                <div id="help">
+                    <li><a href="#">Helps <i class="fa-solid fa-angle-down"></i></a>
+                        <ul class="help-menu">
+                            <li>Help Center</li>
+                            <li>Contact Us</li>
+                            <li>How to Buy</li>
+                            <li>Track Your Order</li>
+                        </ul>
+                    </li>
+                </div>
+            </ul>
+
+            <div class="menu-2nd">
+                <div class="usd">
+                    <button>English, USD <i class="fa-solid fa-angle-down"></i></button>
+                    <ul id="usd-menu">
+                        <li>اردو (UR)</li>
+                        <li>Español (ES)</li>
+                        <li>Français (FR)</li>
+                        <li>Deutsch (DE)</li>
+                        <li>中文 (CN)</li>
+                    </ul>
+                </div>
+                <div class="ship">
+                    <button> Ship to <img src="./ASSETS/Layout1/Image/flags/DE@2x.png" alt=""> <i
+                            class="fa-solid fa-angle-down"></i></button>
+                    <ul id="ship-menu">
+                        <li> Arabic <img src="./ASSETS/Layout1/Image/flags/AE@2x.png" alt=""></li>
+                        <li> Chaina <img src="./ASSETS/Layout1/Image/flags/CN@2x.png" alt=""></li>
+                        <li> Britain <img src="./ASSETS/Layout1/Image/flags/GB@2x.png" alt=""></li>
+                        <li> USA <img src="./ASSETS/Layout1/Image/flags/US@2x.png" alt=""></li>
+                        <li> France <img src="./ASSETS/Layout1/Image/flags/FR@2x.png" alt=""></li>
+                        <li> Denmark <img src="./ASSETS/Layout1/Image/flags/DK@2x.png" alt=""></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================== main ======================== -->
+
+    <main>
+
+        <!-- ========================= main-nav =========================== -->
+
+        <ul class="main-nav">
+            <li>Home <i class="fa-solid fa-angle-right"></i></li>
+            <li>Clothings <i class="fa-solid fa-angle-right"></i></li>
+            <li>Men's wear <i class="fa-solid fa-angle-right"></i></li>
+            <li>Summer clothing</li>
+        </ul>
+
+        <!-- ================================= main-in ========================= -->
+
+        <div class="main-in">
+
+            <div class="main-in-1">
+
+                <div class="category">
+                    <span class="side-filter">
+                        <p>Category</p> <i class="fa-solid fa-angle-up"></i>
+                    </span>
+                    <div id="active-filter">
+                        <ul>
+                            <li id="hero-1-itm">Mobile accessory</li>
+                            <li id="hero-1-itm">Electronics</li>
+                            <li id="hero-1-itm">Smartphones</li>
+                            <li id="hero-1-itm">Modern tech</li>
+                        </ul>
+                        <a href="#">See all</a>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <span class="side-filter">
+                        <p>Brands</p> <i class="fa-solid fa-angle-up"></i>
+                    </span>
+                    <div id="active-filter">
+
+                        <label><input type="checkbox" value="SumsuALSFIYngsdf"> <span id="chek">Sumsung</span></label><br>
+                        <label><input type="checkbox" value="Sumsungsdf"> <span id="chek">Apple</span></label><br>
+                        <label><input type="checkbox" value="SumsuLIYFDGAngsdf"> <span id="chek">Huawei</span></label><br>
+                        <label><input type="checkbox" value="Sumsungsdf"> <span id="chek">Pocco</span></label><br>
+                        <label><input type="checkbox" value="SumsASEYFGSAungsdf"> <span id="chek">Lenovo</span></label><br>
+                        <a href="#">See all</a>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <span class="side-filter">
+                        <p>Features</p> <i class="fa-solid fa-angle-up"></i>
+                    </span>
+                    <div id="active-filter">
+
+                        <label><input type="checkbox" value="Sumsungsdf"> <span id="chek">Metallic</span></label><br>
+                        <label><input type="checkbox" value="Sumsusdf"> <span id="chek">Plastic cover</span></label><br>
+                        <label><input type="checkbox" value="SuEFWFGSgsdf"> <span id="chek">8GB Ram</span></label><br>
+                        <label><input type="checkbox" value="Sumsf"> <span id="chek">Supper power</span></label><br>
+                        <label><input type="checkbox" value="SumsunASGKYASgsdf"> <span id="chek">Large memory</span></label><br>
+                        <a href="#">See all</a>
+                    </div>
+                </div>
+                <div class="category">
+                    <span class="side-filter">
+                        <p>Price Range</p> <i class="fa-solid fa-angle-up"></i>
+                    </span>
+                    <div id="active-filter">
+
+                        <input type="range" min="0" max="1000">
+                        <div class="rang-div">
+                            <div>
+                                <p>Min</p>
+                                <input type="text" name="" id="rng">
+                            </div>
+
+                            <div>
+                                <p>Max</p>
+                                <input type="text" name="" id="rng">
+                            </div>
+                        </div>
+                        <button id="apply"> Apply </button>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <span class="side-filter">
+                        <p>Condition</p> <i class="fa-solid fa-angle-up"></i>
+                    </span>
+                    <div id="active-filter">
+
+                        <label><input type="radio"> <span id="chek">Any</span></label><br>
+                        <label><input type="radio"> <span id="chek">Refurbished</span></label><br>
+                        <label><input type="radio"> <span id="chek">Brand new</span></label><br>
+                        <label><input type="radio"> <span id="chek">Old times</span></label><br>
+                        <label><input type="radio"> <span id="chek">Large memory</span></label><br>
+                        <a href="#">See all</a>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <span class="side-filter">
+                        <p>Rating</p> <i class="fa-solid fa-angle-up"></i>
+                    </span>
+                    <div id="active-filter">
+
+                        <label><input type="checkbox"> <i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i> <i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i></label><br>
+                        <label><input type="checkbox"> <i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"></i> </label><br>
+                        <label><input type="checkbox"> <i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></label><br>
+                        <label><input type="checkbox"> <i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"
+                                style="color: rgb(255, 177, 59);"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></label><br>
+
+
+                    </div>
+                </div>
+            </div>
+
+<!-- ==================== "main-in-2" ======================== -->
+
+            <div class="main-in-2">
+                <div class="mobile-acces">
+                    <p>12,911 items <b>Mobile accessory</b></p>
+                    <div class="mobile-acces-in">
+                        <input type="checkbox" checked>Verifed only
+                        <div class="featured">Featured <i class="fa-solid fa-angle-down"></i></div>
+                        <i class="fa-solid fa-border-all"></i>
+                        <i class="fa-solid fa-bars" id="active-i"></i>
+                    </div>
+                </div>
+
+
+                <!-- ============================== selected-filter ============================== -->
+
+
+                <div class="select-filter">
+                    <div class="selected-filtrs" id="selected-filtrs">
+                    
+                    </div>
+                </div>
+
+
+
+                <!-- ========================== mobile-detail ======================= -->
+
+                <div class="mobile-detail">
+
+                    <div class="tech-detail">
+                       <a href="./web-detail.html" target="_blank">
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-1.png" height="220px" alt="">
+                            <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div></a>
+
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-2.png" height="220px" alt="">
+                              <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div>
+
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-3.png" height="220px" alt="">
+                              <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div>
+                       
+                    </div>
+
+                        <div class="tech-detail">
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-4.png" height="220px" alt="">
+                            <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div>
+
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-5.png" height="220px" alt="">
+                              <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div>
+
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-6.png" height="220px" alt="">
+                              <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div>
+                       
+                    </div>
+
+                        <div class="tech-detail">
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-7.png" height="220px" alt="">
+                            <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div>
+
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-8.png" height="220px" alt="">
+                              <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div>
+
+                        <div class="tech-in">
+                            <img src="./ASSETS/Image/tech/tech-3.png" height="220px" alt="">
+                              <div class="tech-detail-in">
+                                 <span class="heart">  <h6>$998.00 <span>$1128.00</span></h6><i class="fa-regular fa-heart"
+                                    id="regular"></i> <i class="fa-solid fa-heart" id="solid"></i></span>
+
+                                    <div class="star-div">
+                                <div>
+                                    <i class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i> <i
+                                        class="fa-solid fa-star" style="color:rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star" style="color: rgb(255, 177, 59);"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <p>7.5</p>
+                            </div>
+                               <p id="tech-para">GoPro HERO6 4K Action Camera-Black</p>
+                            </div>
+                        </div>
+                       
+                    </div>
+
+                    
+ 
+
+
+
+                </div>
+            </div>
+        </div>
+
+        <!-- =============================== pages-show ========================== -->
+
+        <div class="pages-div">
+            <div class="show-page">Show 10 <i class="fa-solid fa-angle-down"></i></div>
+            <div class="count-page">
+                <div id="show-page-i"><i class="fa-solid fa-angle-left"></i></div>
+                <div id="show-page-i" class="activediv">1</div>
+                <div id="show-page-i">2</div>
+                <div id="show-page-i">3</div>
+                <div id="show-page-i"><i class="fa-solid fa-angle-right"></i></div>
+            </div>
+        </div>
+
+        <!-- ============================ subscribe ========================= -->
+
+
+        <section class="subscribe">
+            <h1>Subscribe on our newsletter</h1>
+            <p>Get daily news on up comming offers from many suppliers all over the world</p>
+            <div class="input-group">
+                <span class="input-group-text"><i class="fa-regular fa-envelope"></i></span>
+                <input type="email" class="form-control" placeholder="Email">
+                <button id="prim">Source now</button>
+            </div>
+
+        </section>
+    </main>
+
+
+
+    <!-- ============================== footer =========================== -->
+
+    <footer>
+        <div class="footer-in-1">
+            <img src="./ASSETS/Layout/Brand/logo-colored.png" height="50px" alt="">
+            <p>Best information about the company geis here but mow loerm ipsum is</p>
+            <div class="foort-icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+        <div class="footer-in-2">
+            <div>
+                <p>About</p>
+                <ul>
+                    <li>About Us</li>
+                    <li>find store</li>
+                    <li>Categories</li>
+                    <li>Blogs</li>
+                </ul>
+            </div>
+            <div>
+                <p>Internship</p>
+                <ul>
+                    <li>About Us</li>
+                    <li>find store</li>
+                    <li>Categories</li>
+                    <li>Blogs</li>
+                </ul>
+            </div>
+            <div>
+                <p>Information</p>
+                <ul>
+                    <li>Help Center</li>
+                    <li>Money Refund</li>
+                    <li>Shipping</li>
+                    <li>Contect us</li>
+                </ul>
+            </div>
+            <div>
+                <p>For user</p>
+                <ul>
+                    <li>Login</li>
+                    <li>Register</li>
+                    <li>Setting</li>
+                    <li>My Orders</li>
+                </ul>
+            </div>
+            <div>
+                <p>For user</p>
+                <ul>
+                    <li><img src="./ASSETS/Layout/Misc/market-button.png" alt=""></li>
+                    <li><img src="./ASSETS/Layout/Misc/Group.png" alt=""></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <div class="copy-right">
+        <p>&copy; 2023 Ecommerce.</p>
+        <span><img src="./ASSETS/Layout1/Image/flags/US@2x.png" height="20px" alt=""> English <i
+                class="fa-solid fa-angle-up"></i></span>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
